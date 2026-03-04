@@ -1,0 +1,31 @@
+# Secret keys — never commit
+.env
+
+# RAG index (large binary + derived data — rebuild with build_index.py)
+data/rag_index/embeddings.npy
+data/rag_index/chunks.json
+
+# Evaluation results (generated at runtime)
+results/
+reports/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

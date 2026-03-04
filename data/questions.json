@@ -1,0 +1,362 @@
+[
+  {
+    "id": "rag_001",
+    "category": "rag",
+    "question": "What shape does the Kuznets curve predict for the relationship between economic development and income inequality?",
+    "expected_tool": "rag_tool",
+    "difficulty": "easy",
+    "notes": "Core hypothesis of the paper — inverted-U shape"
+  },
+  {
+    "id": "rag_002",
+    "category": "rag",
+    "question": "Who originally proposed the Kuznets curve hypothesis, and in what year?",
+    "expected_tool": "rag_tool",
+    "difficulty": "easy",
+    "notes": "Simon Kuznets, 1955"
+  },
+  {
+    "id": "rag_003",
+    "category": "rag",
+    "question": "According to the paper, which four countries were included in the empirical analysis?",
+    "expected_tool": "rag_tool",
+    "difficulty": "easy",
+    "notes": "Core dataset selection described in the methodology"
+  },
+  {
+    "id": "rag_004",
+    "category": "rag",
+    "question": "Based on the Kuznets study, what formula does the paper use to derive the Pareto alpha parameter from the Gini coefficient?",
+    "expected_tool": "rag_tool",
+    "difficulty": "medium",
+    "notes": "alpha = (1+G)/(2G) — paper should define this formula explicitly"
+  },
+  {
+    "id": "rag_005",
+    "category": "rag",
+    "question": "According to the paper, which of the four studied countries showed the most stable income distribution over the observed period?",
+    "expected_tool": "rag_tool",
+    "difficulty": "medium",
+    "notes": "Requires reading country-specific findings"
+  },
+  {
+    "id": "rag_006",
+    "category": "rag",
+    "question": "What was the RMSE of the best-performing model for the United Kingdom in the fixed train-test split evaluation described in the paper?",
+    "expected_tool": "rag_tool",
+    "difficulty": "hard",
+    "notes": "Specific numeric result — only findable in the paper"
+  },
+  {
+    "id": "rag_007",
+    "category": "rag",
+    "question": "According to the paper, what machine learning models were tested for forecasting the Gini coefficient?",
+    "expected_tool": "rag_tool",
+    "difficulty": "easy",
+    "notes": "Methodology section — model selection"
+  },
+  {
+    "id": "rag_008",
+    "category": "rag",
+    "question": "Based on the research paper, what GDP per capita threshold does the Kuznets curve model predict as the turning point for inequality?",
+    "expected_tool": "rag_tool",
+    "difficulty": "medium",
+    "notes": "Turning point estimate from the paper's fitted model"
+  },
+  {
+    "id": "rag_009",
+    "category": "rag",
+    "question": "According to the paper, what data source was used to obtain historical Gini coefficient values?",
+    "expected_tool": "rag_tool",
+    "difficulty": "easy",
+    "notes": "Data section — World Bank, SWIID, or similar"
+  },
+  {
+    "id": "rag_010",
+    "category": "rag",
+    "question": "In the Kuznets study, what evaluation metric was used to compare model performance across countries?",
+    "expected_tool": "rag_tool",
+    "difficulty": "easy",
+    "notes": "RMSE and/or MAE — specific to the paper's evaluation framework"
+  },
+  {
+    "id": "rag_011",
+    "category": "rag",
+    "question": "According to the paper, did the empirical data for any of the studied countries confirm the classic Kuznets inverted-U pattern?",
+    "expected_tool": "rag_tool",
+    "difficulty": "medium",
+    "notes": "Core finding — does empirical data support the hypothesis?"
+  },
+  {
+    "id": "rag_012",
+    "category": "rag",
+    "question": "Based on the Kuznets Curve paper, what time period does the historical dataset span?",
+    "expected_tool": "rag_tool",
+    "difficulty": "easy",
+    "notes": "Date range of the dataset used"
+  },
+  {
+    "id": "rag_013",
+    "category": "rag",
+    "question": "According to the paper, how was the train-test split defined for the model evaluation?",
+    "expected_tool": "rag_tool",
+    "difficulty": "medium",
+    "notes": "Fixed vs rolling split, split ratio or year"
+  },
+  {
+    "id": "rag_014",
+    "category": "rag",
+    "question": "In the research paper, what relationship does the authors find between GDP per capita and the Gini coefficient for the United States?",
+    "expected_tool": "rag_tool",
+    "difficulty": "medium",
+    "notes": "Country-specific finding for US"
+  },
+  {
+    "id": "rag_015",
+    "category": "rag",
+    "question": "According to the paper, what is the main conclusion about whether the Kuznets curve hypothesis holds in modern data?",
+    "expected_tool": "rag_tool",
+    "difficulty": "easy",
+    "notes": "Conclusion section — does modern data support the hypothesis?"
+  },
+  {
+    "id": "wolfram_001",
+    "category": "wolfram",
+    "question": "If a Gini coefficient is 0.45, compute the Pareto alpha using the formula alpha = (1 + G) / (2 * G).",
+    "expected_tool": "wolfram_tool",
+    "difficulty": "easy",
+    "notes": "Direct formula substitution"
+  },
+  {
+    "id": "wolfram_002",
+    "category": "wolfram",
+    "question": "What is the integral of x squared from 0 to 10?",
+    "expected_tool": "wolfram_tool",
+    "difficulty": "easy",
+    "notes": "Basic calculus — integral of x^2 from 0 to 10 = 333.33"
+  },
+  {
+    "id": "wolfram_003",
+    "category": "wolfram",
+    "question": "Compute the RMSE between predicted values [0.41, 0.43, 0.40] and actual values [0.40, 0.41, 0.42].",
+    "expected_tool": "wolfram_tool",
+    "difficulty": "medium",
+    "notes": "RMSE = sqrt(mean((pred-actual)^2))"
+  },
+  {
+    "id": "wolfram_004",
+    "category": "wolfram",
+    "question": "What is the derivative of f(G) = (1 + G) / (2 * G) with respect to G?",
+    "expected_tool": "wolfram_tool",
+    "difficulty": "medium",
+    "notes": "Calculus — derivative of the Pareto alpha formula"
+  },
+  {
+    "id": "wolfram_005",
+    "category": "wolfram",
+    "question": "Calculate the compound annual growth rate (CAGR) of a Gini coefficient that goes from 0.35 in the year 2000 to 0.42 in the year 2020.",
+    "expected_tool": "wolfram_tool",
+    "difficulty": "medium",
+    "notes": "CAGR = (end/start)^(1/n) - 1"
+  },
+  {
+    "id": "wolfram_006",
+    "category": "wolfram",
+    "question": "Solve for x in the equation 3x squared minus 12x plus 9 equals 0.",
+    "expected_tool": "wolfram_tool",
+    "difficulty": "easy",
+    "notes": "Quadratic equation — roots at x=1 and x=3"
+  },
+  {
+    "id": "wolfram_007",
+    "category": "wolfram",
+    "question": "Compute the natural logarithm of 2.718281828.",
+    "expected_tool": "wolfram_tool",
+    "difficulty": "easy",
+    "notes": "ln(e) ≈ 1.0"
+  },
+  {
+    "id": "wolfram_008",
+    "category": "wolfram",
+    "question": "What is the exact value of the definite integral of e to the power of negative x squared from negative infinity to positive infinity?",
+    "expected_tool": "wolfram_tool",
+    "difficulty": "hard",
+    "notes": "Gaussian integral = sqrt(pi)"
+  },
+  {
+    "id": "wolfram_009",
+    "category": "wolfram",
+    "question": "Calculate the mean and standard deviation of the following Gini values: 0.32, 0.35, 0.38, 0.41, 0.36, 0.33.",
+    "expected_tool": "wolfram_tool",
+    "difficulty": "easy",
+    "notes": "Descriptive statistics"
+  },
+  {
+    "id": "wolfram_010",
+    "category": "wolfram",
+    "question": "Compute the value of the Lorenz curve at income share p = 0.4, assuming a Pareto distribution with alpha = 2.5.",
+    "expected_tool": "wolfram_tool",
+    "difficulty": "hard",
+    "notes": "Lorenz curve formula for Pareto distribution"
+  },
+  {
+    "id": "wolfram_011",
+    "category": "wolfram",
+    "question": "What is 15 factorial?",
+    "expected_tool": "wolfram_tool",
+    "difficulty": "easy",
+    "notes": "15! = 1,307,674,368,000"
+  },
+  {
+    "id": "wolfram_012",
+    "category": "wolfram",
+    "question": "Solve the system of equations: 2x + 3y = 12 and 4x minus y = 5.",
+    "expected_tool": "wolfram_tool",
+    "difficulty": "medium",
+    "notes": "Linear system — exact algebraic solution"
+  },
+  {
+    "id": "wolfram_013",
+    "category": "wolfram",
+    "question": "Compute the correlation coefficient between GDP series [25000, 30000, 35000, 40000] and Gini series [0.30, 0.35, 0.38, 0.36].",
+    "expected_tool": "wolfram_tool",
+    "difficulty": "medium",
+    "notes": "Pearson correlation calculation"
+  },
+  {
+    "id": "wolfram_014",
+    "category": "wolfram",
+    "question": "What is the exact value of sin(pi divided by 3) plus cos(pi divided by 6)?",
+    "expected_tool": "wolfram_tool",
+    "difficulty": "easy",
+    "notes": "Trigonometry — exact values"
+  },
+  {
+    "id": "wolfram_015",
+    "category": "wolfram",
+    "question": "If GDP per capita grows at 3 percent per year starting from 10000 dollars, compute the value after exactly 25 years.",
+    "expected_tool": "wolfram_tool",
+    "difficulty": "easy",
+    "notes": "Compound growth: 10000 * (1.03)^25"
+  },
+  {
+    "id": "serper_001",
+    "category": "serper",
+    "question": "What is the current Gini coefficient for the United States according to the latest World Bank data?",
+    "expected_tool": "serper_tool",
+    "difficulty": "easy",
+    "notes": "Live data — World Bank updates regularly"
+  },
+  {
+    "id": "serper_002",
+    "category": "serper",
+    "question": "Who won the most recent Nobel Prize in Economics, and what was the prize awarded for?",
+    "expected_tool": "serper_tool",
+    "difficulty": "easy",
+    "notes": "Current event — Nobel 2024 or 2025"
+  },
+  {
+    "id": "serper_003",
+    "category": "serper",
+    "question": "What new AI regulation policies has the European Union announced in early 2026?",
+    "expected_tool": "serper_tool",
+    "difficulty": "medium",
+    "notes": "Recent news — EU AI Act implementation developments"
+  },
+  {
+    "id": "serper_004",
+    "category": "serper",
+    "question": "What does the latest IMF World Economic Outlook say about global income inequality trends?",
+    "expected_tool": "serper_tool",
+    "difficulty": "medium",
+    "notes": "Live report — IMF publishes WEO twice yearly"
+  },
+  {
+    "id": "serper_005",
+    "category": "serper",
+    "question": "What is the current federal minimum wage in the United States as of 2026?",
+    "expected_tool": "serper_tool",
+    "difficulty": "easy",
+    "notes": "Current policy fact"
+  },
+  {
+    "id": "serper_006",
+    "category": "serper",
+    "question": "According to the most recent data, what is the unemployment rate in the United Kingdom?",
+    "expected_tool": "serper_tool",
+    "difficulty": "easy",
+    "notes": "Live economic indicator"
+  },
+  {
+    "id": "serper_007",
+    "category": "serper",
+    "question": "What are the latest findings from the World Inequality Report published most recently?",
+    "expected_tool": "serper_tool",
+    "difficulty": "medium",
+    "notes": "Annual report — most recent edition"
+  },
+  {
+    "id": "serper_008",
+    "category": "serper",
+    "question": "Who is the current President of the World Bank, and what are their stated priorities?",
+    "expected_tool": "serper_tool",
+    "difficulty": "easy",
+    "notes": "Current personnel and recent statements"
+  },
+  {
+    "id": "serper_009",
+    "category": "serper",
+    "question": "What has the OECD recently reported about wealth inequality trends in developed nations in 2025 or 2026?",
+    "expected_tool": "serper_tool",
+    "difficulty": "medium",
+    "notes": "Recent OECD publication"
+  },
+  {
+    "id": "serper_010",
+    "category": "serper",
+    "question": "What is the current inflation rate in Germany according to the most recent official statistics?",
+    "expected_tool": "serper_tool",
+    "difficulty": "easy",
+    "notes": "Live economic indicator"
+  },
+  {
+    "id": "serper_011",
+    "category": "serper",
+    "question": "According to the latest available data, what is China's current Gini coefficient?",
+    "expected_tool": "serper_tool",
+    "difficulty": "medium",
+    "notes": "Live data — may vary by source"
+  },
+  {
+    "id": "serper_012",
+    "category": "serper",
+    "question": "What new economic inequality policies did the United States government announce in 2025 or 2026?",
+    "expected_tool": "serper_tool",
+    "difficulty": "medium",
+    "notes": "Recent US policy news"
+  },
+  {
+    "id": "serper_013",
+    "category": "serper",
+    "question": "What is the most recent global poverty rate according to the World Bank's latest estimates?",
+    "expected_tool": "serper_tool",
+    "difficulty": "easy",
+    "notes": "World Bank poverty tracker — updated regularly"
+  },
+  {
+    "id": "serper_014",
+    "category": "serper",
+    "question": "According to recent news, which country currently has the highest income inequality measured by Gini coefficient?",
+    "expected_tool": "serper_tool",
+    "difficulty": "medium",
+    "notes": "Current ranking — live data needed"
+  },
+  {
+    "id": "serper_015",
+    "category": "serper",
+    "question": "What did economists say about the state of global inequality at the most recent World Economic Forum in Davos?",
+    "expected_tool": "serper_tool",
+    "difficulty": "hard",
+    "notes": "Recent event coverage — WEF Davos 2025 or 2026"
+  }
+]
